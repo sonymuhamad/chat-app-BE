@@ -1,0 +1,47 @@
+# Binaries for programs and plugins
+*.exe
+*.darwin
+*.linux
+*.windows
+*.freebsd
+*.netbsd
+*.openbsd
+*.solaris
+*.plan9
+*.dragonfly
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go tool when building a single package
+*.out
+
+# Dependency management
+# Go modules (uncomment if you're not using Go modules in a specific project)
+# vendor/
+# go.sum
+
+# IDE/Editor specific files
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# Logs and temporary files
+log/
+tmp/
+*.log
+*.tmp
+
+# Environment variables
+.env
+.env.*
+
+# macOS specific files
+.DS_Store
+
+# Other generated files
+# If you have specific generated files (e.g., from protobuf compilation), add them here
+# *.pb.go
